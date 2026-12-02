@@ -4,7 +4,7 @@ B.Tech IT Student (Mumbai) · **Blue Team / Security Engineering & Systems**
 - **Security Research:** Discovered & responsibly disclosed a `P2/S2` entitlement bypass in Google Antigravity / Family Plan ([Google Bug Hunters](https://bughunters.google.com/profile/c4dd0adf-1de8-451a-9c36-03fadfa92359) · Issue `#569115813` · `$500` Abuse VRP)
 - **Building:** [`SentinelBoard`](https://github.com/omkarambre1/SentinelBoard) — SOC Analyst Workbench for IOC enrichment, live telemetry triage, and incident tracking (`TypeScript`, `Supabase`)
 - **Systems & Reversing:** [`Cosmic-Byte-Spectrum-Driver-Linux`](https://github.com/omkarambre1/Cosmic-Byte-Spectrum-Driver-Linux) — Reverse-engineered USB HID protocol into a Linux driver, CLI & Web GUI (`Rust`)
-- **Currently Preparing:** `CompTIA Security+ (SY0-701)` · `Google Cybersecurity Professional Certificate` · `TryHackMe SOC Level 1`
+- **Currently Preparing:** `CompTIA Security+ (SY0-701)` · `TryHackMe SOC Level 1`
 
 ## Tech Stack
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
